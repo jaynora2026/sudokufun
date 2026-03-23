@@ -25,3 +25,7 @@ For the fastest response, include your device model, iOS version, and a short de
 ## About the app
 
 Sudoku Fun is an ad-free Sudoku app for people who want to feel smart, not stuck.
+## Privacy Policy
+
+Read our full privacy policy here: [Privacy Policy](privacy-policy.md)
+
